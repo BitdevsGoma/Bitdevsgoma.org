@@ -1,7 +1,7 @@
 ---
 layout: post
 type: socratic
-title: "Séminaire Socratique #16"
+title: "Séminaire Socratique #17"
 ---
 
 ### **Agenda**
