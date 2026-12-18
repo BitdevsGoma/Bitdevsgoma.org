@@ -12,6 +12,11 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
+
+    @media (max-width: $mid-screen) {
+      align-items: flex-start;
+    }
   }
 
   &-logo {
@@ -24,15 +29,19 @@
 
   &-nav {
     display: flex;
+    align-items: center;
     font-size: 1.3rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    row-gap: 0.6rem;
 
     @media (max-width: $small-screen) {
       font-size: 1.1rem;
     }
 
     a {
-      color: #333;
-      opacity: 0.4;
+      color: var(--font-color);
+      opacity: 0.55;
       margin-left: 1.5rem;
 
       &:hover {
@@ -41,4 +50,52 @@
       }
     }
   }
+}
+
+.Theme-toggle {
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-left: 1.5rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--surface-color);
+  color: var(--font-color);
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+
+  &:hover {
+    color: $primary-color;
+    transform: rotate(8deg);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary-color;
+    outline-offset: 3px;
+  }
+
+  svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  &-sun {
+    fill: none;
+  }
+
+  &-moon {
+    fill: currentColor;
+    stroke: none;
+  }
+}
+
+html[data-theme='dark'] .Theme-toggle-sun,
+html[data-theme='light'] .Theme-toggle-moon {
+  display: none;
 }

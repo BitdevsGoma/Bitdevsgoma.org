@@ -10,6 +10,24 @@ $primary-color: #FF9900;
 $background-color: #FFF;
 $font-color: #333;
 
+:root {
+  --background-color: #FFF;
+  --font-color: #333;
+  --muted-color: rgba(51, 51, 51, 0.4);
+  --surface-color: #F7F7F5;
+  --border-color: rgba(51, 51, 51, 0.12);
+  color-scheme: light;
+}
+
+html[data-theme='dark'] {
+  --background-color: #151713;
+  --font-color: #E7E8E3;
+  --muted-color: rgba(231, 232, 227, 0.55);
+  --surface-color: #20221E;
+  --border-color: rgba(231, 232, 227, 0.14);
+  color-scheme: dark;
+}
+
 // Screen size for responsiveness
 $small-screen: 400px;
 $mid-screen: 768px;

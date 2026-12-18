@@ -2,8 +2,9 @@ html, body {
   font-family: $body-font;
   font-size: 16px;
   line-height: 1.5;
-  background-color: $background-color;
-  color: $font-color;
+  background-color: var(--background-color);
+  color: var(--font-color);
+  transition: background-color 220ms ease, color 220ms ease;
 
   @media (max-width: $large-screen) {
     font-size: 14px;
