@@ -7,7 +7,7 @@ translation_key: socratic-seminar-19
 
 ### **Programme**
 
-### **Introduction et bienvenue**
+### **Introduction et bienvenue** 
 
 **Mot d'ouverture : Zed**
 
