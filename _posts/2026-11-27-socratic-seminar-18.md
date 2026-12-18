@@ -4,71 +4,77 @@ type: socratic
 title: "Séminaire Socratique #18"
 ---
 
-### **Agenda**
+### **Programme**
 
 
 
-### **Introduction and Welcome**
+### **Introduction et bienvenue**
 
-**Opening Remarks – Zed**
+**Mot d'ouverture – Zed**
 
-* Introduction and welcome of participants
-* Presentation of the session's objectives
-* Introduction to the day's technical topics
+- Introduction et accueil des participants
+- Présentation des objectifs de la session
+- Introduction aux sujets techniques du jour
 
-### **First Presentation – Bitcoin Networks and Their Characteristics**
+### **Première présentation – Les réseaux Bitcoin et leurs caractéristiques**
 
-**Speaker: CUBAKA BIRATO Israël**
+**Intervenant : CUBAKA BIRATO Israël**
 
-**Understanding Bitcoin Networks**
+**Comprendre les réseaux Bitcoin**
 
-* Different types of Bitcoin networks
-* Characteristics and roles of each network
-* Advantages of the different network environments
-* Limitations and disadvantages
-* Implementation and execution mechanisms
-* Scope of application and potential use cases
-* Understanding why each network exists
-Bitcoin Core and the Bitcoin Ecosystem
-* The role of Bitcoin Core within the ecosystem
-* Understanding the infrastructure supporting Bitcoin
-* What happens behind the scenes when using a Bitcoin wallet
-* Understanding the interactions between wallets and Bitcoin infrastructure
-Technical Discussion
-* Questions and answers
-* Deeper exploration of the concepts presented
-* Technical discussions to strengthen participants' understanding
+- Les différents types de réseaux Bitcoin
+- Caractéristiques et rôles de chaque réseau
+- Avantages des différents environnements réseau
+- Limites et inconvénients
+- Mécanismes de mise en œuvre et d'exécution
+- Champ d'application et cas d'utilisation potentiels
+- Comprendre pourquoi chaque réseau existe
+
+**Bitcoin Core et l'écosystème Bitcoin**
+
+- Le rôle de Bitcoin Core au sein de l'écosystème
+- Comprendre l'infrastructure qui soutient Bitcoin
+- Ce qui se passe en coulisses lors de l'utilisation d'un portefeuille Bitcoin
+- Comprendre les interactions entre les portefeuilles et l'infrastructure Bitcoin
+
+**Discussion technique**
+
+- Questions et réponses
+- Exploration approfondie des concepts présentés
+- Discussions techniques pour renforcer la compréhension des participants
 
 
-### **Second Presentation – Interacting with Bitcoin Through a Telegram Bot**
+### **Deuxième présentation – Interagir avec Bitcoin via un bot Telegram**
 
-**Speaker: MUMBERE SALUMU Chrispin**
+**Intervenant : MUMBERE SALUMU Chrispin**
 
-**Introduction to Bitgram**
+**Introduction à Bitgram**
 
-* Understanding how to interact with Bitcoin without using a traditional wallet application
-* Introduction to Telegram as an interface for Bitcoin wallet operations
-* Presentation of Bitgram, a Telegram bot developed by the speaker
-* Understanding the use of a Telegram bot as a Bitcoin Regtest wallet
-* Exploring the concept of building this type of Telegram bot
-Practical Demonstration
-* Understanding how the bot works
-* Creating a Bitcoin wallet
-* Sending bitcoins through the Telegram bot
-* Receiving bitcoins through the Telegram bot
-* Exploring the practical interaction between Telegram and the Bitcoin Regtest environment
+- Comprendre comment interagir avec Bitcoin sans utiliser une application de portefeuille traditionnelle
+- Introduction à Telegram comme interface pour les opérations de portefeuille Bitcoin
+- Présentation de Bitgram, un bot Telegram développé par l'intervenant
+- Comprendre l'utilisation d'un bot Telegram comme portefeuille Bitcoin Regtest
+- Explorer le concept de création de ce type de bot Telegram
+
+**Démonstration pratique**
+
+- Comprendre le fonctionnement du bot
+- Créer un portefeuille Bitcoin
+- Envoyer des bitcoins via le bot Telegram
+- Recevoir des bitcoins via le bot Telegram
+- Explorer l'interaction pratique entre Telegram et l'environnement Bitcoin Regtest
 
 ---
 
-### Location
+### Lieu
 
 L'événement se déroule au **Genesis Bar**
 
 Sis 150, Av. Mayimoto, Q. Kyeshero  
-Goma / Nord-Kivu DRC
-Réf: Hôpital DOCS Kyeshero 
+Goma / Nord-Kivu RDC
+Réf : Hôpital DOCS Kyeshero 
 
-[Map](https://goo.gl/maps/6S79eh2rn5RK3BhEA)  
+[Carte](https://goo.gl/maps/6S79eh2rn5RK3BhEA)  
 
 ---
 
@@ -84,6 +90,5 @@ Sponsorisé par **Btrust**.
 ### Rappels importants
 
 - Pas de photos, vidéos ni enregistrements audio.  
-- [Règle de la Maison de Chatham](https://www.chathamhouse.org/about-us/chatham-house-rule) 
-- Proposez des idées de sujets pour notre prochain séminaire !  
-- Suggest topics for the next Socratic seminar ! [Où trouver des sujets ?](/topics)
+- [Règle de Chatham House](https://www.chathamhouse.org/about-us/chatham-house-rule) 
+- Proposez des idées de sujets pour notre prochain séminaire ! [Où trouver des sujets ?](/topics)
