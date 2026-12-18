@@ -2,6 +2,7 @@
 layout: post
 type: socratic
 title: "Séminaire Socratique #6"
+translation_key: socratic-seminar-6
 ---
 
 ### Agenda
