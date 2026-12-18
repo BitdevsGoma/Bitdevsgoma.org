@@ -1,0 +1,33 @@
+fr:
+  tagline: "BitDevsGoma est une rencontre mensuelle consacrée à la recherche et au développement de Bitcoin."
+  home_about: "BitDevsGoma est un meetup (rencontre) consacré à la recherche et au développement de Bitcoin."
+  upcoming_events: "Événements prochains et récents"
+  all_events: "Voir tous les événements"
+  nav:
+    events: "Événements"
+    luma: "Luma"
+    whatsapp: "WhatsApp"
+    twitter: "X"
+  source: "Code source sur GitHub"
+  rss: "Flux RSS"
+  meetup: "Lien Meetup"
+  language_switch: "English"
+  theme_dark: "Passer au thème sombre"
+  theme_light: "Passer au thème clair"
+
+en:
+  tagline: "BitDevsGoma is a monthly meetup dedicated to Bitcoin research and development."
+  home_about: "BitDevsGoma is a meetup dedicated to Bitcoin research and development."
+  upcoming_events: "Upcoming and recent events"
+  all_events: "View all events"
+  nav:
+    events: "Events"
+    luma: "Luma"
+    whatsapp: "WhatsApp"
+    twitter: "X"
+  source: "Source code on GitHub"
+  rss: "RSS feed"
+  meetup: "Meetup link"
+  language_switch: "Français"
+  theme_dark: "Switch to dark theme"
+  theme_light: "Switch to light theme"

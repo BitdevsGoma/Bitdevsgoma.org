@@ -95,6 +95,22 @@
   }
 }
 
+.Header-nav .Language-switch {
+  margin-left: 1.5rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--font-color);
+  opacity: 0.8;
+  font-size: 0.85em;
+
+  &:hover {
+    border-color: $primary-color;
+    color: $primary-color;
+    opacity: 1;
+  }
+}
+
 html[data-theme='dark'] .Theme-toggle-sun,
 html[data-theme='light'] .Theme-toggle-moon {
   display: none;

@@ -1,19 +1,30 @@
 <header class="Header">
+  {% assign locale = site.data.i18n[page.lang] %}
   <div class="Header-inner">
     <div class="Header-logo">
-      <a href="{{ site.github.url }}/">{{ site.data.settings.title }}</a>
+      <a href="{{ site.github.url }}{% if page.lang == 'en' %}/en{% endif %}/">{{ site.data.settings.title }}</a>
     </div>
     <nav class="Header-nav">
       {% for item in site.data.settings.menu %}
         {% if item.external %}
         <a href="{{ item.url }}" target="_blank" rel="noopener nofollow">
-            {{ item.name }}
+            {{ locale.nav[item.key] }}
         </a>
         {% else %}
-          <a href="{{ site.github.url }}{{ item.url }}">{{ item.name }}</a>
+          <a href="{{ site.github.url }}{% if page.lang == 'en' %}/en{% endif %}{{ item.url }}">{{ locale.nav[item.key] }}</a>
         {% endif %}
       {% endfor %}
-      <button class="Theme-toggle" type="button" aria-label="Passer au theme sombre" title="Passer au theme sombre">
+      {% assign alternate_lang = "en" %}
+      {% if page.lang == "en" %}
+        {% assign alternate_lang = "fr" %}
+      {% endif %}
+      {% capture alternate_url %}{% include translation_url.html lang=alternate_lang fallback=true %}{% endcapture %}
+      <a class="Language-switch" href="{{ site.github.url }}{{ alternate_url | strip }}" lang="{{ alternate_lang }}" hreflang="{{ alternate_lang }}">{{ locale.language_switch }}</a>
+      <button class="Theme-toggle" type="button"
+        aria-label="{{ locale.theme_dark }}"
+        title="{{ locale.theme_dark }}"
+        data-label-dark="{{ locale.theme_dark }}"
+        data-label-light="{{ locale.theme_light }}">
         <svg class="Theme-toggle-sun" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4"></circle>
           <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>

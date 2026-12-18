@@ -1,20 +1,23 @@
 ---
 layout: default
+title: Où trouver des sujets ?
+description: "Des ressources pour trouver des sujets de séminaires Bitcoin à Goma."
+translation_key: topics
 ---
 
-#### Where to Find Topics for Future Seminars
+#### Où trouver des sujets pour les prochains séminaires ?
 
-Below is a list of suggested places to find interesting socratic seminar topics to discuss at
-BitDevsGoma meetups. If you have any others to add to the list let us know.
+Voici quelques ressources pour trouver des sujets intéressants à discuter lors des séminaires socratiques
+de BitDevsGoma. N'hésitez pas à nous en proposer d'autres.
 
-### Mailing Lists, News Letters, Q&As
+### Listes de diffusion, newsletters et questions-réponses
 
 - [bitcoin-dev mailing list](https://lists.linuxfoundation.org/mailman/listinfo/bitcoin-dev)
 - [lightning-dev mailing list](https://lists.linuxfoundation.org/mailman/listinfo/lightning-dev)
 - [Bitcoin Optech](https://bitcoinops.org/)
 - [Bitcoin Stack Exchange](https://bitcoin.stackexchange.com/)
 
-### Github Repositories
+### Dépôts GitHub
 
 - [Bitcoin Core](https://github.com/bitcoin/bitcoin)
 - [Core Lightning](https://github.com/ElementsProject/lightning)
@@ -25,7 +28,7 @@ BitDevsGoma meetups. If you have any others to add to the list let us know.
 - [Bitcoin Dev Kit](https://github.com/bitcoindevkit)
 - [Fedimint](https://github.com/fedimint)
 
-### Other Meetups
+### Autres meetups
 
 - [BitdevsNBO](https://bitdevsnbo.org)
 - [BitdevsLagos](https://bitdevslagos.org/)
@@ -42,7 +45,7 @@ BitDevsGoma meetups. If you have any others to add to the list let us know.
 - [BitDevs Nashville](https://nashbitdevs.org/)
 - [BitDevs Vancouver](https://bitdevs.ca/)
 
-### [Freenode IRC](https://freenode.net/)
+### [IRC Freenode](https://freenode.net/)
 
 - #bitcoin-core-pr-reviews
 - #bitcore-core-dev

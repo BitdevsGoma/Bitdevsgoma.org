@@ -28,11 +28,26 @@ title: "Name of the Post"
 
 After that, it's just simple markdown. The site will auto-generate the rest.
 
+### Translated Posts and Pages
+
+French is the default language. English pages live under `en/`, and translated
+posts keep their own files in `_posts/`. Give both versions the same
+`translation_key` and set the translated version's `lang` to `en`:
+
+```yaml
+lang: en
+translation_key: socratic-seminar-20
+permalink: /en/2027-01-30-socratic-seminar-20
+```
+
+Use the same `translation_key` on the French version. The language switcher
+links to the matching translation when available and otherwise returns to the
+other language's homepage.
+
 ## Changing Site Data
 
-All site configurations are either contained in `_config.yml` or
-`_data/settings.yml`. Some data is duplicated between the two due to the way
-Jekyll injects variables, so be sure to update both.
+Site configuration is in `_config.yml`; navigation and site settings are in
+`_data/settings.yml`; translated interface text is in `_data/i18n.yml`.
 
 ## Attributions
 

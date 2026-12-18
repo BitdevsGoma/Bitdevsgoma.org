@@ -2,7 +2,7 @@ title: 'BitDevsGoma'
 tagline: 'BitDevsGoma est une rencontre mensuelle consacrée à la recherche et au développement de Bitcoin.'
 
 menu:
-  - {name: 'Events', url: '/events'}
-  - {name: 'Luma', url: 'https://luma.com/user/BitdevsGoma', external: true}
-  - {name: 'Whatsapp', url: 'https://chat.whatsapp.com/LDcuoctOUBE5dp9eYnjx1V', external: true}
-  - {name: 'Tweeter', url: 'https://x.com/bitdevsGoma', external: true}
+  - {key: 'events', url: '/events'}
+  - {key: 'luma', url: 'https://luma.com/user/BitdevsGoma', external: true}
+  - {key: 'whatsapp', url: 'https://chat.whatsapp.com/LDcuoctOUBE5dp9eYnjx1V', external: true}
+  - {key: 'twitter', url: 'https://x.com/bitdevsGoma', external: true}

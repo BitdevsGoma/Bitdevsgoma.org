@@ -1,8 +1,9 @@
 <head>
 
+  {% assign locale = site.data.i18n[page.lang] %}
   <title>
     {% if page.title == "Home" %}
-      {{ site.data.settings.title }} | {{ site.data.settings.tagline }}
+      {{ site.data.settings.title }} | {{ locale.tagline }}
     {% else %}
       {{ page.title }} | {{ site.data.settings.title }}
     {% endif %}
@@ -25,6 +26,14 @@
 
   <link rel="stylesheet" href="{{ site.github.url }}/assets/css/style.css">
   <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet">
+
+  {% capture french_url %}{% include translation_url.html lang="fr" %}{% endcapture %}
+  {% capture english_url %}{% include translation_url.html lang="en" %}{% endcapture %}
+  {% if french_url != "" and english_url != "" %}
+    <link rel="alternate" hreflang="fr" href="{{ site.github.url }}{{ french_url | strip }}">
+    <link rel="alternate" hreflang="en" href="{{ site.github.url }}{{ english_url | strip }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.github.url }}{{ french_url | strip }}">
+  {% endif %}
 
   <script type="text/javascript" src="{{ site.github.url }}/assets/js/script.js" defer></script>
 

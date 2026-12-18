@@ -1,0 +1,34 @@
+---
+layout: default
+title: Home
+description: "BitDevsGoma is a meetup dedicated to Bitcoin research and development."
+lang: en
+translation_key: home
+---
+
+{% assign locale = site.data.i18n[page.lang] %}
+<div class="Home">
+  <p class="Home-about">{{ locale.home_about }}</p>
+
+  <div class="Home-posts">
+    <h2 class="Home-posts-title">{{ locale.upcoming_events }}</h2>
+    {% assign event_posts = 7 %}
+    {% assign counter = 0 %}
+    {% for post in site.posts %}
+      {% if post.lang == page.lang %}
+        {% if post.type == "socratic" or post.type == "whitepaper" %}
+          <div class="Home-posts-post">
+            <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
+            <span class="Home-posts-post-arrow">&raquo;</span>
+            <a class="Home-posts-post-title" href="{{ post.url }}.html">{{ post.title }}</a>
+          </div>
+          {% assign counter = counter | plus: 1 %}
+          {% if counter == event_posts %}
+            {% break %}
+          {% endif %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+    <p><a href="/en/events.html">{{ locale.all_events }}</a></p>
+  </div>
+</div>

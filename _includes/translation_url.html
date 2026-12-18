@@ -1,0 +1,25 @@
+{%- assign translation_url = "" -%}
+{%- if page.translation_key -%}
+  {%- for candidate in site.pages -%}
+    {%- if candidate.translation_key == page.translation_key and candidate.lang == include.lang -%}
+      {%- assign translation_url = candidate.url -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if translation_url == "" -%}
+    {%- for candidate in site.posts -%}
+      {%- if candidate.translation_key == page.translation_key and candidate.lang == include.lang -%}
+        {%- assign translation_url = candidate.url | append: ".html" -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if translation_url == "" and include.fallback -%}
+  {%- if include.lang == "en" -%}
+    {%- assign translation_url = "/en/" -%}
+  {%- else -%}
+    {%- assign translation_url = "/" -%}
+  {%- endif -%}
+{%- endif -%}
+{{- translation_url -}}

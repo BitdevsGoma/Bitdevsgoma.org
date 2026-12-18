@@ -1,16 +1,21 @@
 ---
 layout: default
-title: Meetings
+title: Événements
+description: "Les événements et séminaires de la communauté BitDevsGoma."
+translation_key: events
 ---
 
 <div class="Home">
   <div class="Home-posts">
+    <h1 class="Post-title">{{ page.title }}</h1>
     {% for post in site.posts %}
-      <div class="Home-posts-post">
-        <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-        <span class="Home-posts-post-arrow">&raquo;</span>
-        <a class="Home-posts-post-title" href="{{ post.url }}.html">{{ post.title }}</a> 
-      </div>
+      {% if post.lang == page.lang %}
+        <div class="Home-posts-post">
+          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
+          <span class="Home-posts-post-arrow">&raquo;</span>
+          <a class="Home-posts-post-title" href="{{ post.url }}.html">{{ post.title }}</a>
+        </div>
+      {% endif %}
     {% endfor %}
   </div>
 </div>

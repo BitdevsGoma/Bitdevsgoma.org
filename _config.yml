@@ -6,6 +6,18 @@ plugins: [jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 incremental: true
 future: true # allow posts with future dates
 
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      lang: fr
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      lang: fr
+
 sass:
   sass_dir: assets/css
   style: :compressed
