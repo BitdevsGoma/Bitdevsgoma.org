@@ -16,7 +16,7 @@ title: "Séminaire Socratique #19"
 
 ### **Première présentation : Au-delà de la couche de base : Lightning, Sidechains et architectures modernes**
 
-**Intervenant : CUBAKA BIRATO Israël**
+**Intervenant : CUBAKA BIRATO Israël **
 
 **Limites de la couche 1 et nécessité d'une couche d'exécution**
 
