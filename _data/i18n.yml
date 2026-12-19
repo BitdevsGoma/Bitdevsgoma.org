@@ -11,7 +11,7 @@ fr:
   source: "Code source sur GitHub"
   rss: "Flux RSS"
   meetup: "Lien Meetup"
-  language_switch: "English"
+  language_switch: "EN"
   theme_dark: "Passer au thème sombre"
   theme_light: "Passer au thème clair"
 
@@ -28,6 +28,6 @@ en:
   source: "Source code on GitHub"
   rss: "RSS feed"
   meetup: "Meetup link"
-  language_switch: "Français"
+  language_switch: "FR"
   theme_dark: "Switch to dark theme"
   theme_light: "Switch to light theme"
